@@ -14,3 +14,5 @@ A web application that can displays poll questions and allow the visitor to sele
 5. Have CSS styling and texts are easy to read.
 6. Application has at least 2 interesting questions.
 7. All work is committed to GitHub.
+## Retrospective and TA Suggestions
+to be added.
