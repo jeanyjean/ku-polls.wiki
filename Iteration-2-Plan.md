@@ -1,7 +1,7 @@
 ## Goal
 Improve the navigation and page layout, and add an ending date for voting on a poll. Another objective is to externalize configuration data for security and portability.
 
-## Feature
+## Features
 1. Have default landing url.
 2. Question will have an end date for voting.
 3. User will be redirect back to index page when a poll doesn't allow voting.
