@@ -1,6 +1,6 @@
 ## Goal
 A web application that can displays poll questions and allow the visitor to select a poll and vote. The web application will count the number of answers for each response and display a summary for the selected poll. The poll will have a publication date and users will be allow to vote only on this date.
-## Feature
+## Features
 1. The web application can show the list of available polls.
 2. Poll will not be shown before the publication date.
 3. The web application can show the poll questions and lists of choice.
